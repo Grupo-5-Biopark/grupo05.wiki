@@ -9,7 +9,7 @@ Bem-vindo à documentação do projeto. O objetivo deste sistema é gerar relat�
 Esses documentos descrevem o negócio, as regras e a linguagem do projeto.
 
 * [[Linguagem Ubíqua (Ubiquitous Language)]] - O dicionário principal com os termos e regras de negócio.
-* [[Histórias de Usuário]] - *(Página a ser criada com as funcionalidades detalhadas)*
+* [[Histórias de Usuário (User stories)]] - A lista de funcionalidades detalhadas para o MVP.
 
 ---
 
